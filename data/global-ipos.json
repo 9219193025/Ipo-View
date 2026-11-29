@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:53:16.343387+00:00",
+  "generatedAt": "2026-11-29T01:10:39.297149+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -184,26 +184,6 @@
     },
     {
       "country": "US",
-      "name": "NuvOx Therapeutics, Inc.",
-      "filingDate": "2026-10-29",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Pharma / Chemicals",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1966126&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "KAT Construction Services, Inc.",
-      "filingDate": "2026-10-29",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "General",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2142104&type=S-1"
-    },
-    {
-      "country": "US",
       "name": "Anthropic, PBC",
       "filingDate": "2026-11-10",
       "listingDate": "",
@@ -255,7 +235,7 @@
     {
       "country": "US",
       "name": "MED-X, INC.",
-      "filingDate": "2026-10-29",
+      "filingDate": "2026-11-05",
       "listingDate": "",
       "amount": "TBA",
       "industry": "Pharma / Chemicals",
