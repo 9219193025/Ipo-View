@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:09:59.856437+00:00",
+  "generatedAt": "2026-11-30T00:40:26.871695+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -44,16 +44,6 @@
     },
     {
       "country": "US",
-      "name": "Exascale Labs Holdings Inc.",
-      "filingDate": "2026-10-30",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Technology / Software",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2109869&type=S-1"
-    },
-    {
-      "country": "US",
       "name": "Encore Medical, Inc.",
       "filingDate": "2026-11-16",
       "listingDate": "",
@@ -71,16 +61,6 @@
       "industry": "Industrials",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2113640&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "Evernorth Holdings Inc.",
-      "filingDate": "2026-10-30",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Brokerage",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2092592&type=S-1"
     },
     {
       "country": "US",
@@ -261,6 +241,26 @@
       "industry": "Technology / Software",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2136881&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "Simwon America Corp.",
+      "filingDate": "2026-11-06",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Automotive",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1698506&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "CSTS Enterprises Inc.",
+      "filingDate": "2026-11-25",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "General",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2101280&type=S-1"
     }
   ]
 }
