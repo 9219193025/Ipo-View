@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:11:05.007912+00:00",
+  "generatedAt": "2026-12-07T04:29:57.180713+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -234,16 +234,6 @@
     },
     {
       "country": "US",
-      "name": "SeeQC, Inc.",
-      "filingDate": "2026-11-06",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Technology / Software",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1779977&type=S-1"
-    },
-    {
-      "country": "US",
       "name": "Zeno42 Inc.",
       "filingDate": "2026-11-19",
       "listingDate": "",
@@ -254,16 +244,6 @@
     },
     {
       "country": "US",
-      "name": "Simwon America Corp.",
-      "filingDate": "2026-11-06",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Automotive",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1698506&type=S-1"
-    },
-    {
-      "country": "US",
       "name": "CSTS Enterprises Inc.",
       "filingDate": "2026-11-25",
       "listingDate": "",
@@ -271,6 +251,16 @@
       "industry": "General",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2101280&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "KAT Construction Services, Inc.",
+      "filingDate": "2026-12-02",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "General",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2142104&type=S-1"
     }
   ]
 }
