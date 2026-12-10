@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T16:20:20.977895+00:00",
+  "generatedAt": "2026-12-10T06:23:28.874668+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -31,16 +31,6 @@
       "industry": "General",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2149773&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "Research Alliance Corp V",
-      "filingDate": "2026-11-09",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "General",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2137779&type=S-1"
     },
     {
       "country": "US",
@@ -194,16 +184,6 @@
     },
     {
       "country": "US",
-      "name": "Rezera Inc.",
-      "filingDate": "2026-11-09",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Pharma / Chemicals",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2141583&type=S-1"
-    },
-    {
-      "country": "US",
       "name": "LIS Technologies Inc",
       "filingDate": "2026-11-18",
       "listingDate": "",
@@ -261,6 +241,36 @@
       "industry": "General",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2142104&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "Arxis, Inc.",
+      "filingDate": "2026-12-07",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Automotive",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2093536&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.",
+      "filingDate": "2026-12-08",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Pharma / Chemicals",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2107904&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "EON Resources Inc.",
+      "filingDate": "2026-11-25",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Oil & Gas",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1842556&type=S-1"
     }
   ]
 }
