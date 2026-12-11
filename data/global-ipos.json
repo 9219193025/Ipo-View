@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:23:55.549985+00:00",
+  "generatedAt": "2026-12-11T12:15:23.569675+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -44,6 +44,16 @@
     },
     {
       "country": "US",
+      "name": "Starton Holdings, Inc.",
+      "filingDate": "2026-12-11",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Pharma / Chemicals",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2049977&type=S-1"
+    },
+    {
+      "country": "US",
       "name": "Encore Medical, Inc.",
       "filingDate": "2026-11-16",
       "listingDate": "",
@@ -51,16 +61,6 @@
       "industry": "Instruments / MedTech",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1838003&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "VME Companies, Inc.",
-      "filingDate": "2026-11-10",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Industrials",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2113640&type=S-1"
     },
     {
       "country": "US",
@@ -164,16 +164,6 @@
     },
     {
       "country": "US",
-      "name": "Anthropic, PBC",
-      "filingDate": "2026-11-10",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Technology / Software",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2130357&type=S-1"
-    },
-    {
-      "country": "US",
       "name": "Patriot Mobile Inc.",
       "filingDate": "2026-11-24",
       "listingDate": "",
@@ -191,6 +181,16 @@
       "industry": "Pharma / Chemicals",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1973276&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "Anthropic, PBC",
+      "filingDate": "2026-11-17",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Technology / Software",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2130357&type=S-1"
     },
     {
       "country": "US",
@@ -271,6 +271,16 @@
       "industry": "Oil & Gas",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1842556&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "Card Edge Technology, Inc.",
+      "filingDate": "2026-12-04",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "General",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166322&type=S-1"
     }
   ]
 }
