@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T12:15:23.569675+00:00",
+  "generatedAt": "2026-12-12T06:03:36.472030+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -61,6 +61,16 @@
       "industry": "Instruments / MedTech",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1838003&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "American Barrick Gold Corp",
+      "filingDate": "2026-12-11",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Mining",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2162540&type=S-1"
     },
     {
       "country": "US",
@@ -224,6 +234,16 @@
     },
     {
       "country": "US",
+      "name": "Tailored Brands, Inc. / DE",
+      "filingDate": "2026-12-11",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "General",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2045151&type=S-1"
+    },
+    {
+      "country": "US",
       "name": "CSTS Enterprises Inc.",
       "filingDate": "2026-11-25",
       "listingDate": "",
@@ -271,16 +291,6 @@
       "industry": "Oil & Gas",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1842556&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "Card Edge Technology, Inc.",
-      "filingDate": "2026-12-04",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "General",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166322&type=S-1"
     }
   ]
 }
