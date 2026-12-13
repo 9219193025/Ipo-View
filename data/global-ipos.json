@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T22:38:49.785045+00:00",
+  "generatedAt": "2026-12-13T09:57:18.941405+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -84,16 +84,6 @@
     },
     {
       "country": "US",
-      "name": "Rothe Development, Inc.",
-      "filingDate": "2026-11-12",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Automotive",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2108671&type=S-1"
-    },
-    {
-      "country": "US",
       "name": "Wella Co",
       "filingDate": "2026-11-13",
       "listingDate": "",
@@ -124,16 +114,6 @@
     },
     {
       "country": "US",
-      "name": "FireFly Robotics, Inc.",
-      "filingDate": "2026-11-12",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Industrials",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1660851&type=S-1"
-    },
-    {
-      "country": "US",
       "name": "SB Energy, Inc.",
       "filingDate": "2026-11-19",
       "listingDate": "",
@@ -151,16 +131,6 @@
       "industry": "Professional Services",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1712762&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "Nscale plc",
-      "filingDate": "2026-11-12",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Technology / Software",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2110365&type=S-1"
     },
     {
       "country": "US",
@@ -291,6 +261,16 @@
       "industry": "Oil & Gas",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1842556&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "Card Edge Technology, Inc.",
+      "filingDate": "2026-12-04",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "General",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166322&type=S-1"
     }
   ]
 }
