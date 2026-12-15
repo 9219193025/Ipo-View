@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:11:38.735865+00:00",
+  "generatedAt": "2026-12-15T13:26:53.180921+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -251,16 +251,6 @@
       "industry": "General",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166322&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "Core Specialty Insurance Holdings, Inc.",
-      "filingDate": "2026-11-16",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Insurance",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1834261&type=S-1"
     }
   ]
 }
