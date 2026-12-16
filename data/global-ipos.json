@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:26:53.180921+00:00",
+  "generatedAt": "2026-12-16T06:45:38.647635+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -21,6 +21,16 @@
       "industry": "Instruments / MedTech",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1490171&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "American Barrick Gold Corp",
+      "filingDate": "2026-12-15",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Mining",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2162540&type=S-1"
     },
     {
       "country": "US",
@@ -61,16 +71,6 @@
       "industry": "Technology / Software",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2016221&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "American Barrick Gold Corp",
-      "filingDate": "2026-12-11",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Mining",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2162540&type=S-1"
     },
     {
       "country": "US",
@@ -241,16 +241,6 @@
       "industry": "Oil & Gas",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1842556&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "Card Edge Technology, Inc.",
-      "filingDate": "2026-12-04",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "General",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166322&type=S-1"
     }
   ]
 }
