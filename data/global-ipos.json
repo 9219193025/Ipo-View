@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:53:27.412925+00:00",
+  "generatedAt": "2026-12-16T23:56:14.177578+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -201,16 +201,6 @@
       "industry": "General",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2101280&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "KAT Construction Services, Inc.",
-      "filingDate": "2026-12-02",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "General",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2142104&type=S-1"
     }
   ]
 }
