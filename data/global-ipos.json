@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:56:14.177578+00:00",
+  "generatedAt": "2026-12-17T05:37:47.221485+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -34,16 +34,6 @@
     },
     {
       "country": "US",
-      "name": "Agility Robotics, Inc.",
-      "filingDate": "2026-11-16",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Industrials",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2074973&type=S-1"
-    },
-    {
-      "country": "US",
       "name": "Starton Holdings, Inc.",
       "filingDate": "2026-12-11",
       "listingDate": "",
@@ -55,7 +45,7 @@
     {
       "country": "US",
       "name": "Encore Medical, Inc.",
-      "filingDate": "2026-11-16",
+      "filingDate": "2026-12-03",
       "listingDate": "",
       "amount": "TBA",
       "industry": "Instruments / MedTech",
@@ -201,6 +191,16 @@
       "industry": "General",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2101280&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "KAT Construction Services, Inc.",
+      "filingDate": "2026-12-02",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "General",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2142104&type=S-1"
     }
   ]
 }
