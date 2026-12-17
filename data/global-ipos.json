@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:48:42.671650+00:00",
+  "generatedAt": "2026-12-17T18:17:48.864871+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -191,6 +191,16 @@
       "industry": "General",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2101280&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "ConsumerDirect, Inc",
+      "filingDate": "2026-12-17",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Technology / Software",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1569744&type=S-1"
     }
   ]
 }
