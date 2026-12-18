@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:24:11.427072+00:00",
+  "generatedAt": "2026-12-18T01:40:59.358984+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -134,16 +134,6 @@
     },
     {
       "country": "US",
-      "name": "Anthropic, PBC",
-      "filingDate": "2026-11-17",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Technology / Software",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2130357&type=S-1"
-    },
-    {
-      "country": "US",
       "name": "BirchBioMed Inc.",
       "filingDate": "2026-11-19",
       "listingDate": "",
@@ -155,7 +145,7 @@
     {
       "country": "US",
       "name": "MED-X, INC.",
-      "filingDate": "2026-11-17",
+      "filingDate": "2026-11-19",
       "listingDate": "",
       "amount": "TBA",
       "industry": "Pharma / Chemicals",
