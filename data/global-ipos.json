@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T23:30:50.096655+00:00",
+  "generatedAt": "2026-12-19T04:53:12.444664+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -31,6 +31,16 @@
       "industry": "Mining",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2162540&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "Diagonal Therapeutics, Inc.",
+      "filingDate": "2026-12-18",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Pharma / Chemicals",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2153984&type=S-1"
     },
     {
       "country": "US",
@@ -74,6 +84,16 @@
     },
     {
       "country": "US",
+      "name": "CoVolt Power, Inc.",
+      "filingDate": "2026-12-18",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "General",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2131613&type=S-1"
+    },
+    {
+      "country": "US",
       "name": "Alopexx, Inc.",
       "filingDate": "2026-11-24",
       "listingDate": "",
@@ -114,6 +134,16 @@
     },
     {
       "country": "US",
+      "name": "Neo Aeronautics, Inc.",
+      "filingDate": "2026-12-18",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Instruments / MedTech",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2036444&type=S-1"
+    },
+    {
+      "country": "US",
       "name": "Patriot Mobile Inc.",
       "filingDate": "2026-11-24",
       "listingDate": "",
@@ -121,16 +151,6 @@
       "industry": "Telecom",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2148546&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "LIS Technologies Inc",
-      "filingDate": "2026-11-18",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Pharma / Chemicals",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1973276&type=S-1"
     },
     {
       "country": "US",
@@ -181,16 +201,6 @@
       "industry": "General",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2101280&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "ConsumerDirect, Inc",
-      "filingDate": "2026-12-17",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Technology / Software",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1569744&type=S-1"
     }
   ]
 }
