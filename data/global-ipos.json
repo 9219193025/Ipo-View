@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:42:44.590209+00:00",
+  "generatedAt": "2026-12-21T18:49:31.626110+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -134,6 +134,16 @@
     },
     {
       "country": "US",
+      "name": "Aura Consolidated Group, Inc.",
+      "filingDate": "2026-12-21",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Technology / Software",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2055301&type=S-1"
+    },
+    {
+      "country": "US",
       "name": "BirchBioMed Inc.",
       "filingDate": "2026-12-15",
       "listingDate": "",
@@ -154,6 +164,16 @@
     },
     {
       "country": "US",
+      "name": "Quantum Space, Inc.",
+      "filingDate": "2026-12-21",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Automotive",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2145371&type=S-1"
+    },
+    {
+      "country": "US",
       "name": "CSTS Enterprises Inc.",
       "filingDate": "2026-11-25",
       "listingDate": "",
@@ -161,16 +181,6 @@
       "industry": "General",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2101280&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "ConsumerDirect, Inc",
-      "filingDate": "2026-12-17",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Technology / Software",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1569744&type=S-1"
     }
   ]
 }
