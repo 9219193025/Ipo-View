@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:13:36.379652+00:00",
+  "generatedAt": "2026-12-21T01:30:22.295628+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -74,16 +74,6 @@
     },
     {
       "country": "US",
-      "name": "Forge Nano Holdings, Inc.",
-      "filingDate": "2026-11-20",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Industrials",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2101833&type=S-1"
-    },
-    {
-      "country": "US",
       "name": "CoVolt Power, Inc.",
       "filingDate": "2026-12-18",
       "listingDate": "",
@@ -105,7 +95,7 @@
     {
       "country": "US",
       "name": "bioAffinity Technologies, Inc.",
-      "filingDate": "2026-11-20",
+      "filingDate": "2026-11-25",
       "listingDate": "",
       "amount": "TBA",
       "industry": "Professional Services",
