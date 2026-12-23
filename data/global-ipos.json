@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T21:21:34.995632+00:00",
-  "source": "preserved-previous",
+  "generatedAt": "2026-12-23T01:39:08.469719+00:00",
+  "source": "SEC+HKEX",
   "ipos": [
     {
       "country": "US",
@@ -64,6 +64,16 @@
     },
     {
       "country": "US",
+      "name": "NTH CYCLE HOLDINGS, INC.",
+      "filingDate": "2026-12-22",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Pharma / Chemicals",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2102713&type=S-1"
+    },
+    {
+      "country": "US",
       "name": "Everli Global Holdings Inc.",
       "filingDate": "2026-12-14",
       "listingDate": "",
@@ -94,6 +104,26 @@
     },
     {
       "country": "US",
+      "name": "CloudDepots Holdings Inc.",
+      "filingDate": "2026-12-22",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "General",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2108686&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "Talawar Tx Inc.",
+      "filingDate": "2026-12-22",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Pharma / Chemicals",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2140859&type=S-1"
+    },
+    {
+      "country": "US",
       "name": "bioAffinity Technologies, Inc.",
       "filingDate": "2026-11-25",
       "listingDate": "",
@@ -101,6 +131,16 @@
       "industry": "Professional Services",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1712762&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "Beauty Star Inc.",
+      "filingDate": "2026-12-22",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "General",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165147&type=S-1"
     },
     {
       "country": "US",
@@ -171,16 +211,6 @@
       "industry": "Automotive",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2145371&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "CSTS Enterprises Inc.",
-      "filingDate": "2026-11-25",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "General",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2101280&type=S-1"
     }
   ]
 }
