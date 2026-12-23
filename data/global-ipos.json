@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:38:15.159055+00:00",
+  "generatedAt": "2026-12-23T16:28:15.636171+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -51,6 +51,16 @@
       "industry": "Pharma / Chemicals",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2049977&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "KiNRG, Inc.",
+      "filingDate": "2026-12-23",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "General",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=95572&type=S-1"
     },
     {
       "country": "US",
@@ -191,26 +201,6 @@
       "industry": "Pharma / Chemicals",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1670747&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "Tailored Brands, Inc. / DE",
-      "filingDate": "2026-12-11",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "General",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2045151&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "Quantum Space, Inc.",
-      "filingDate": "2026-12-21",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Automotive",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2145371&type=S-1"
     }
   ]
 }
