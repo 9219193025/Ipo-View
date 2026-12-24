@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:29:30.048981+00:00",
+  "generatedAt": "2026-12-24T01:48:40.583386+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -64,6 +64,16 @@
     },
     {
       "country": "US",
+      "name": "Rezera Inc.",
+      "filingDate": "2026-12-23",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Pharma / Chemicals",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2141583&type=S-1"
+    },
+    {
+      "country": "US",
       "name": "Encore Medical, Inc.",
       "filingDate": "2026-12-03",
       "listingDate": "",
@@ -111,6 +121,16 @@
       "industry": "Pharma / Chemicals",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1880995&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "Oak Hill Bio Inc.",
+      "filingDate": "2026-12-23",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Pharma / Chemicals",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2118032&type=S-1"
     },
     {
       "country": "US",
