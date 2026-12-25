@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T01:40:13.010462+00:00",
-  "source": "preserved-previous",
+  "generatedAt": "2026-12-25T08:52:02.225247+00:00",
+  "source": "SEC+HKEX",
   "ipos": [
     {
       "country": "US",
@@ -11,16 +11,6 @@
       "industry": "Pharma / Chemicals",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2135148&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "Earlens Corp",
-      "filingDate": "2026-11-24",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Instruments / MedTech",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1490171&type=S-1"
     },
     {
       "country": "US",
@@ -41,6 +31,16 @@
       "industry": "Pharma / Chemicals",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2153984&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "Earlens Corp",
+      "filingDate": "2026-12-15",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Instruments / MedTech",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1490171&type=S-1"
     },
     {
       "country": "US",
@@ -115,7 +115,7 @@
     {
       "country": "US",
       "name": "Alopexx, Inc.",
-      "filingDate": "2026-11-24",
+      "filingDate": "2026-12-15",
       "listingDate": "",
       "amount": "TBA",
       "industry": "Pharma / Chemicals",
@@ -184,16 +184,6 @@
     },
     {
       "country": "US",
-      "name": "Elmet Group Co.",
-      "filingDate": "2026-11-24",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "General",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2101698&type=S-1"
-    },
-    {
-      "country": "US",
       "name": "Neo Aeronautics, Inc.",
       "filingDate": "2026-12-18",
       "listingDate": "",
@@ -204,16 +194,6 @@
     },
     {
       "country": "US",
-      "name": "Patriot Mobile Inc.",
-      "filingDate": "2026-11-24",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Telecom",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2148546&type=S-1"
-    },
-    {
-      "country": "US",
       "name": "Aura Consolidated Group, Inc.",
       "filingDate": "2026-12-21",
       "listingDate": "",
@@ -221,6 +201,16 @@
       "industry": "Technology / Software",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2055301&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "BirchBioMed Inc.",
+      "filingDate": "2026-12-15",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Pharma / Chemicals",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1670747&type=S-1"
     }
   ]
 }
