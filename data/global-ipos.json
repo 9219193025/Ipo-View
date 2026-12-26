@@ -1,17 +1,7 @@
 {
-  "generatedAt": "2026-12-25T21:29:49.006590+00:00",
+  "generatedAt": "2026-12-26T01:41:27.966601+00:00",
   "source": "SEC+HKEX",
   "ipos": [
-    {
-      "country": "US",
-      "name": "Kalohexis, Inc.",
-      "filingDate": "2026-11-25",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Pharma / Chemicals",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2135148&type=S-1"
-    },
     {
       "country": "US",
       "name": "American Barrick Gold Corp",
@@ -154,16 +144,6 @@
     },
     {
       "country": "US",
-      "name": "bioAffinity Technologies, Inc.",
-      "filingDate": "2026-11-25",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Professional Services",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1712762&type=S-1"
-    },
-    {
-      "country": "US",
       "name": "Beauty Star Inc.",
       "filingDate": "2026-12-22",
       "listingDate": "",
@@ -181,6 +161,16 @@
       "industry": "General",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2107094&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "Kalohexis, Inc.",
+      "filingDate": "2026-12-09",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Pharma / Chemicals",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2135148&type=S-1"
     },
     {
       "country": "US",
@@ -211,6 +201,26 @@
       "industry": "Pharma / Chemicals",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1670747&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "Tailored Brands, Inc. / DE",
+      "filingDate": "2026-12-11",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "General",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2045151&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "Quantum Space, Inc.",
+      "filingDate": "2026-12-21",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Automotive",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2145371&type=S-1"
     }
   ]
 }
