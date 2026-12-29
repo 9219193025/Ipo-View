@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:56:19.806564+00:00",
+  "generatedAt": "2026-12-29T12:17:13.682708+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -21,6 +21,16 @@
       "industry": "Pharma / Chemicals",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2153984&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "Soteria Battery Innovation Group Inc.",
+      "filingDate": "2026-12-29",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Electronics",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1807687&type=S-1"
     },
     {
       "country": "US",
@@ -194,6 +204,16 @@
     },
     {
       "country": "US",
+      "name": "Teamshares Inc",
+      "filingDate": "2026-12-29",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "General",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2048951&type=S-1"
+    },
+    {
+      "country": "US",
       "name": "BirchBioMed Inc.",
       "filingDate": "2026-12-15",
       "listingDate": "",
@@ -221,16 +241,6 @@
       "industry": "Automotive",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2145371&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "ConsumerDirect, Inc",
-      "filingDate": "2026-12-17",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Technology / Software",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1569744&type=S-1"
     }
   ]
 }
