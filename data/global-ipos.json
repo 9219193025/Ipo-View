@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:22:18.147623+00:00",
+  "generatedAt": "2026-12-30T01:30:20.391094+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -231,16 +231,6 @@
       "industry": "General",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2045151&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "Quantum Space, Inc.",
-      "filingDate": "2026-12-21",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "Automotive",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2145371&type=S-1"
     }
   ]
 }
