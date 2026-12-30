@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:34:40.283206+00:00",
+  "generatedAt": "2026-12-30T19:21:47.306708+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -184,6 +184,16 @@
     },
     {
       "country": "US",
+      "name": "Oura Inc.",
+      "filingDate": "2026-12-30",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "Industrials",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2133022&type=S-1"
+    },
+    {
+      "country": "US",
       "name": "Neo Aeronautics, Inc.",
       "filingDate": "2026-12-18",
       "listingDate": "",
@@ -221,16 +231,6 @@
       "industry": "Pharma / Chemicals",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1670747&type=S-1"
-    },
-    {
-      "country": "US",
-      "name": "Tailored Brands, Inc. / DE",
-      "filingDate": "2026-12-11",
-      "listingDate": "",
-      "amount": "TBA",
-      "industry": "General",
-      "exchange": "NASDAQ / NYSE",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2045151&type=S-1"
     }
   ]
 }
