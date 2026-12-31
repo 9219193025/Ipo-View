@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:43:41.600859+00:00",
+  "generatedAt": "2026-12-31T03:33:44.845485+00:00",
   "source": "SEC+HKEX",
   "ipos": [
     {
@@ -231,6 +231,16 @@
       "industry": "Pharma / Chemicals",
       "exchange": "NASDAQ / NYSE",
       "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1670747&type=S-1"
+    },
+    {
+      "country": "US",
+      "name": "Tailored Brands, Inc. / DE",
+      "filingDate": "2026-12-11",
+      "listingDate": "",
+      "amount": "TBA",
+      "industry": "General",
+      "exchange": "NASDAQ / NYSE",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2045151&type=S-1"
     }
   ]
 }
